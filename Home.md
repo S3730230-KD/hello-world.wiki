@@ -1,3 +1,3 @@
-![Kira Devine](https://woodsideenergy-my.sharepoint.com/:i:/r/personal/kira_devine_woodside_com_au/Documents/Documents/20200130_170604(0)_2.jpg?csf=1&e=JWgLQd)
+![Kira Devine](https://imgur.com/a/GMXgDY2)
 
 Welcome to the hello-world wiki!

@@ -1,3 +1,2 @@
-![Kira Devine](C:\Users\w45190\Onedrive - Woodside Energy Ltd\Desktop)
-
+![](https://imgur.com/a/GMXgDY2)
 Welcome to the hello-world wiki!

@@ -1,3 +1,3 @@
-![Image](https://imgur.com/a/GMXgDY2)
+![Image](https://i.imgur.com/Xjb41TG.jpg)
 
 Welcome to the hello-world wiki!
